@@ -1,6 +1,8 @@
-# Charlie
+# C.H.A.R.L.I.E. - Local-First Voice AI Assistant
 
-A low-latency, voice-first AI assistant that runs entirely on your local machine.
+A local-first, voice-driven AI assistant with local speech recognition and text-to-speech, streaming LLM conversations, persistent memory, and optional Windows desktop automation.
+
+Speech recognition and text-to-speech run locally; LLM and optional vision requests use the providers configured by the user.
 
 **C**ompletely **H**elpful **A**nd **R**ather **L**ocal **I**ntelligent **E**ngine.
 
